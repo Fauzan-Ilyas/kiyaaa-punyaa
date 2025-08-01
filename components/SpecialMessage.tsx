@@ -12,14 +12,14 @@ const SpecialMessage: React.FC = () => {
 
       </p>
       <p className="text-gray-700 leading-relaxed mt-3">
-        kamuuu disayangi, dikagumi, dan dicintai lebih dari yang bisa diungkapkan
-        kata-kata. semoga tahun ini penuh kebahagiaan dan semuaa impiannyaa terwujud!
+        kamuuu disayangi, dikagumi, dan dicintai lebih dari yang bisa diungkapinn 
+        kata-kata kamuuu istimewaa bangetttt. semoga tahun ini penuh kebahagiaan dan semuaa impiannyaa terwujud!
       </p>
       <p className="text-gray-700 leading-relaxed mt-3">
         dan akuu? akuu cukup punyaa satuuu ajaa—kamuuu:)
       </p>
       <p className="text-gray-700 leading-relaxed mt-3">
-        senyumm duluuu donggg cantiiii😋
+        senyumm duluuu donggg cantiiii smpee gingsulnyaa kliatannn yaaa😋
       </p>
     </section>
   );
